@@ -44,6 +44,7 @@ City University of Seattle
 **Learning, building, and securing networks — one project at a time.**
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-62D9E6?style=for-the-badge&logo=googlechrome&logoColor=071321)](https://henokmolla.com)
+[![Resume](https://img.shields.io/badge/RESUME-152D42?style=for-the-badge&logo=readthedocs&logoColor=62D9E6)](https://henokmolla.com/#resume)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henok-molla)
 [![Projects](https://img.shields.io/badge/PROJECTS-152D42?style=for-the-badge&logo=github&logoColor=62D9E6)](https://github.com/Henok-A-M?tab=repositories)
 [![Email](https://img.shields.io/badge/EMAIL-152D42?style=for-the-badge&logo=gmail&logoColor=62D9E6)](mailto:henok.molla73@gmail.com)
@@ -56,7 +57,7 @@ City University of Seattle
 
 ## 👋 About Me
 
-I'm part of the **Information Technology pathway (Network Security track)** at **Year Up United** and a student at **City University of Seattle**. I'm building practical skills in networking, cybersecurity, and IT support.
+I'm part of the **Information Technology pathway (Network Security track)** at **Year Up United** and I’m working toward an **Associate of Science in General Studies** at **City University of Seattle**. I'm building practical skills in networking, cybersecurity, and IT support.
 
 My interest in technology started when I helped my family troubleshoot phones and computers. I enjoy researching problems, testing solutions, and explaining what I learned in simple terms.
 
@@ -111,26 +112,37 @@ Learn. Build. Improve.
 
 </div>
 
-**Additional skills from my corporate profile**
+**Technical skills from my labs and coursework**
 
-- **IT Support:** Hardware troubleshooting, PC setup, operating systems, software installation, and user support
+- **Windows and IT support:** Active Directory, Group Policy, PowerShell, Windows Server 2022, DNS troubleshooting, and file and share permissions
+- **Networking:** TCP/IP, VLANs, 802.1Q trunks, OSPF, and spanning tree in Cisco Packet Tracer
+- **Cybersecurity:** Wireshark, Windows Defender Firewall, OpenVPN, and SIEM log analysis with Kibana, Logstash, and Winlogbeat
+- **Documentation:** Incident notes and knowledge base articles
 - **Programming & Web:** HTML, Python, MySQL, Java, and C++
 - **Workplace Tools:** Microsoft Office, Teams, and Slack
 - **Professional Skills:** Communication, leadership, teamwork, problem-solving, active listening, adaptability, reliability, and organization
 
-## 📂 Featured Hands-On Work
+## 📂 Featured Projects
 
-**🧩 [VLAN Network Segmentation](https://henokmolla.com/#projects)**
+**[Active Directory Access and Windows Server Administration](https://henokmolla.com/#projects)**
 
-Created VLANs 10, 20, and 30 in Cisco Packet Tracer and practiced switch configuration. My saved lab evidence does not yet confirm completed access-port assignments or VLAN isolation testing.
+Created a lab user in PowerShell, verified group membership, and delegated computer account permissions. I also linked a Group Policy and fixed a DNS issue that blocked a Windows domain join. [User creation screenshot](https://henokmolla.com/ad-lab/create-user-and-add-to-group.webp) · [Group Policy screenshot](https://henokmolla.com/ad-lab/group-policy-link.webp)
 
-**🔎 [Wireshark Security Analysis](https://henokmolla.com/#projects)**
+**[Network Segmentation and Troubleshooting](https://henokmolla.com/#projects)**
 
-Used Wireshark to examine TCP connections, IP communication, and packet behavior during controlled command-and-control (C2) and simulated DDoS security labs. The portfolio screenshots currently show the C2 lab.
+Built a small Packet Tracer lab with two switches, six PCs, and three VLANs. Used ping tests to check connectivity and another lab to verify that traffic could take a different path after a link went down.
 
-**🖥️ [My Home Lab](https://henokmolla.com/#projects)**
+**[My Home Lab](https://henokmolla.com/#projects)**
 
-Built a personal home lab to practice networking, server management, configuration, and troubleshooting. I'm continuing to document the setup and results.
+A personal project for practicing networking, server management, and troubleshooting. Documentation is still in progress.
+
+**[Wireshark Security Analysis](https://henokmolla.com/#projects)**
+
+Captured about 19,000 packets in a controlled Linux lab and used Wireshark to trace TCP connections and investigate simulated command and control traffic. The portfolio includes the lab scenario and packet capture screenshots.
+
+**[Multi State Enterprise Network](https://github.com/Henok-A-M/multi-state-enterprise-network) | In Progress**
+
+Building a simulated network for offices in Washington, California, and Texas. In the Washington build, I verified OSPF failover and recovery and tested VLAN 10 spanning tree failover. The other sites are still planned. [OSPF test results](https://github.com/Henok-A-M/multi-state-enterprise-network/blob/main/testing/WA-OSPF-failover-recovery.md) · [Screenshot gallery](https://github.com/Henok-A-M/multi-state-enterprise-network/tree/main/screenshots)
 
 <details>
 <summary><strong>🔐 Explore my future cybersecurity project ideas</strong></summary>
@@ -140,7 +152,6 @@ Built a personal home lab to practice networking, server management, configurati
 These projects are **planned**, not completed:
 
 - Windows Security Log Monitoring
-- Network Traffic Analysis with Wireshark
 - User Access Management in Microsoft Entra ID
 - Vulnerability Scanning with Nessus
 - SIEM Monitoring with Microsoft Sentinel
@@ -148,7 +159,6 @@ These projects are **planned**, not completed:
 - IP Reputation Analysis with VirusTotal
 - Linux System Hardening
 - Incident Response Playbook
-- Firewall Configuration
 
 [Visit the interactive project gallery](https://henokmolla.com/#projects)
 
@@ -186,6 +196,6 @@ These projects are **planned**, not completed:
 
 ### 🤝 Let's Connect
 
-[🌐 Portfolio](https://henokmolla.com) · [💼 LinkedIn](https://www.linkedin.com/in/henok-molla) · [💻 Projects](https://github.com/Henok-A-M?tab=repositories) · [✉️ Email](mailto:henok.molla73@gmail.com)
+[🌐 Portfolio](https://henokmolla.com) · [Resume](https://henokmolla.com/#resume) · [💼 LinkedIn](https://www.linkedin.com/in/henok-molla) · [💻 Projects](https://github.com/Henok-A-M?tab=repositories) · [✉️ Email](mailto:henok.molla73@gmail.com)
 
 </div>
